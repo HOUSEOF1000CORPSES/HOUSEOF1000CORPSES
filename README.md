@@ -19,19 +19,18 @@
 
 <div align="center">
 
-  Heello hello, im Living dead girl since i dont like names, but check my SP out if u want my names
-  - i use they / them, but i sometimes use all pronouns
-  Im a chapstick lesbian, and im intersex
+  - Misty / Samantha
+- they / them ,, chapstick lesbian - intersex
 - i seen THE rob zombie live on **9/14/2026**
-- i use the pc, and im not always online since i have a life.
-- im autistic, and i have bpd, + some other stuff. Im quite aggressive normally
-- i yumeship with Baby firefly, and nikki freeman. Doubles dni, ok?
-- mexican, american
-- i am hyperfixated on wolves, and werewolfs. I AM a werewolf.
-- i usually sit alone, so c+h always, no matter what. Even if i have dni in my name, or with friends. Be not afraid
-- im usually offtab, not at my house, or doing something. Please, please, do whisper me. im a busy person, i dont reply quickly.
-- Discord - milliesaxe  . ask for socials, ill give you them.
-- im learning the electric guitar, and violin.
+- i love baby firefly
+- <details>
+  <summary>info</summary>-  All socials milliesaxe / milliesaxee. bpd ocd freak. Mexican. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment . Often alone, but you can mainly find me with pounce or davhie. Ok.. Atheist.
+- <details>
+  <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. go away. ifu u dont respect my boundaries, shauna shipman haters dni . DNI MAGA
+- <details>
+  <summary>BYI</summary> i am not nice, and i WILL ghost you. I have Autism, Bpd, OCD, Adhd, dyslexia, + morebut im not gonna say. I have veryvery very short temperment, and i get very mean. my mind works differently than everyone elses so i struggle processing stuff. I copy peoples personalities. 
+ 
+
 
 </div>
 
@@ -51,13 +50,7 @@
 
 <div align="center">
 
-if you want a reason to block me here;
-- I support womens rights, and i believe abortions SHOULD BE LEGAL. its NOT murder if its not born btw. stay mad
-- i hate donald trump, and if you support him go die
-- i make charlie kirk jokes, and i dont give a fuck about his death
-- mexicans are not aliens, and we shouldnt be deported.
-- + more. Im too lazy to type
-- if you dont like me then block me, lmao. Im not here for your pussy drama
+
 
 </div>
 
