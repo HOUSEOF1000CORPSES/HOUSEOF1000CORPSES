@@ -26,7 +26,7 @@
 - <details>
   <summary>info</summary>-  All socials milliesaxe / milliesaxee. bpd ocd freak. Mexican. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment . Often alone, but you can mainly find me with pounce or davhie. Ok.. Atheist.
 - <details>
-  <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. go away. ifu u dont respect my boundaries, shauna shipman haters dni . DNI MAGA
+  <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. go away. ifu u dont respect my boundaries,  DNI MAGA
 - <details>
   <summary>BYI</summary> i am not nice, and i WILL ghost you. I have Autism, Bpd, OCD, Adhd, dyslexia, + morebut im not gonna say. I have veryvery very short temperment, and i get very mean. my mind works differently than everyone elses so i struggle processing stuff. I copy peoples personalities. 
  
@@ -36,7 +36,7 @@
 
 <div align="center">
 
-[MAIN Strawpage](https://milliesaxee.straw.page) - [ugly Strawpage 2](https://milliesaxe.straw.page) - [Rentry](https://rentry.co/milliesaxe)
+[strawpage](https://milliesaxe.straw.page) - [Rentry](https://rentry.co/milliesaxe)
 
 </div>
 
