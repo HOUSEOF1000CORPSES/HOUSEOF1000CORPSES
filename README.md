@@ -24,7 +24,7 @@
 - i seen THE rob zombie live on **9/14/2026**
 - i love baby firefly
 - <details>
-  <summary>info</summary>-  All socials milliesaxe / milliesaxee. bpd ocd freak. Mexican. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment . Often alone, but you can mainly find me with pounce or davhie. Ok.. Atheist.
+  <summary>info</summary>-  All socials milliesaxe / milliesaxee. bpd ocd freak. Mexican. iayor alltimes. i can be nonverbal due to my autism alot, and i have short temperment . 
 - <details>
   <summary>dni</summary> anti petre/agere , homophobes, racists, ableists, anti furries, ZOOPHILES DNI DNID DNI DNID NNI EWWWWW, pedophiles DNID DNIDINDNINDIDNIDNIDIN EWWWW, if youre gonna flirt with me as a MAN. go away. ifu u dont respect my boundaries,  DNI MAGA
 - <details>
